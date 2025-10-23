@@ -5,38 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Nuestro Diario Privado</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="img/logo.png" />
   </head>
   <body class="min-h-screen" style="background-color: #f6f7f7">
     <!-- Navbar -->
     <header class="bg-white shadow-sm sticky top-0 z-50">
       <div
-        class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"
+        class="max-w-6xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between"
       >
+        <!-- Logo y Título -->
         <div class="flex items-center gap-2">
-          <img src="img/logo.png" alt="Logo" class="w-8 h-8" />
-          <h1 class="font-semibold text-xl text-gray-900">
+          <img src="img/logo.png" alt="Logo" class="w-8 h-8 sm:w-10 sm:h-10" />
+          <h1
+            class="font-semibold text-base sm:text-lg md:text-xl text-gray-900 whitespace-nowrap"
+          >
             Nuestros Recuerdos
           </h1>
         </div>
-        <nav class="flex items-center gap-6">
+
+        <!-- Menú Horizontal -->
+        <nav
+          class="flex items-center gap-3 sm:gap-4 md:gap-6 text-xs sm:text-sm"
+        >
           <a
             href="index.html"
-            class="text-gray-700 hover:text-emerald-500 transition"
+            class="text-gray-700 hover:text-emerald-500 transition whitespace-nowrap"
             >Inicio</a
           >
           <a
             href="viaje.html"
-            class="text-gray-700 hover:text-emerald-500 transition"
+            class="text-gray-700 hover:text-emerald-500 transition whitespace-nowrap"
             >Primer viaje</a
           >
           <a
             href="galeria.html"
-            class="text-gray-700 hover:text-emerald-500 transition"
+            class="text-gray-700 hover:text-emerald-500 transition whitespace-nowrap"
             >Galería</a
           >
           <a
             href="formulario.html"
-            class="bg-emerald-400 text-white px-4 py-1 rounded-full text-sm hover:bg-emerald-500 transition"
+            class="bg-emerald-400 text-white px-3 sm:px-4 py-1 rounded-full hover:bg-emerald-500 transition whitespace-nowrap"
             >Recuerdos</a
           >
         </nav>
@@ -44,30 +52,34 @@
     </header>
 
     <!-- Formulario Privado -->
-    <section class="max-w-3xl mx-auto px-6 py-12">
+    <section class="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
       <div
-        class="bg-white rounded-3xl shadow-xl p-8 md:p-12 border border-emerald-100"
+        class="bg-white rounded-2xl sm:rounded-3xl shadow-xl p-6 sm:p-8 md:p-12 border border-emerald-100"
       >
         <!-- Header -->
-        <div class="text-center mb-10">
-          <div class="inline-block bg-emerald-100 rounded-full p-4 mb-4">
-            <span class="text-4xl">📝</span>
+        <div class="text-center mb-8 sm:mb-10">
+          <div
+            class="inline-block bg-emerald-100 rounded-full p-3 sm:p-4 mb-3 sm:mb-4"
+          >
+            <span class="text-3xl sm:text-4xl">📝</span>
           </div>
-          <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+          <h3
+            class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-2 sm:mb-3"
+          >
             Nuestro Diario Privado
           </h3>
-          <p class="text-gray-600 text-base max-w-xl mx-auto">
+          <p class="text-sm sm:text-base text-gray-600 max-w-xl mx-auto px-4">
             Un espacio solo para nosotras, donde guardamos nuestros momentos
             especiales
           </p>
         </div>
 
-        <form id="diarioForm" class="space-y-8">
+        <form id="diarioForm" class="space-y-6 sm:space-y-8">
           <!-- Fecha del recuerdo -->
           <div class="group">
             <label
               for="fecha"
-              class="block text-sm font-semibold text-gray-800 mb-3 flex items-center gap-2"
+              class="block text-sm font-semibold text-gray-800 mb-2 sm:mb-3 flex items-center gap-2"
             >
               <span class="text-emerald-500">📅</span>
               Fecha del recuerdo
@@ -77,7 +89,7 @@
               id="fecha"
               name="fecha"
               required
-              class="w-full px-5 py-3.5 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-emerald-100 focus:border-emerald-400 outline-none transition-all duration-300 text-gray-700 hover:border-emerald-300"
+              class="w-full px-4 sm:px-5 py-3 sm:py-3.5 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-emerald-100 focus:border-emerald-400 outline-none transition-all duration-300 text-gray-700 hover:border-emerald-300 text-sm sm:text-base"
             />
           </div>
 
@@ -85,7 +97,7 @@
           <div class="group">
             <label
               for="momento"
-              class="block text-sm font-semibold text-gray-800 mb-3 flex items-center gap-2"
+              class="block text-sm font-semibold text-gray-800 mb-2 sm:mb-3 flex items-center gap-2"
             >
               <span class="text-emerald-500">✨</span>
               ¿Qué momento fue?
@@ -95,7 +107,7 @@
               id="momento"
               name="momento"
               required
-              class="w-full px-5 py-3.5 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-emerald-100 focus:border-emerald-400 outline-none transition-all duration-300 hover:border-emerald-300"
+              class="w-full px-4 sm:px-5 py-3 sm:py-3.5 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-emerald-100 focus:border-emerald-400 outline-none transition-all duration-300 hover:border-emerald-300 text-sm sm:text-base"
               placeholder="Ej: Nuestra plática en la playa..."
             />
           </div>
@@ -104,7 +116,7 @@
           <div class="group">
             <label
               for="descripcion"
-              class="block text-sm font-semibold text-gray-800 mb-3 flex items-center gap-2"
+              class="block text-sm font-semibold text-gray-800 mb-2 sm:mb-3 flex items-center gap-2"
             >
               <span class="text-emerald-500">💭</span>
               Cuéntame más...
@@ -113,8 +125,8 @@
               id="descripcion"
               name="descripcion"
               required
-              rows="6"
-              class="w-full px-5 py-3.5 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-emerald-100 focus:border-emerald-400 outline-none transition-all duration-300 resize-none hover:border-emerald-300"
+              rows="5"
+              class="w-full px-4 sm:px-5 py-3 sm:py-3.5 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-emerald-100 focus:border-emerald-400 outline-none transition-all duration-300 resize-none hover:border-emerald-300 text-sm sm:text-base"
               placeholder="Escribe aquí todo lo que quieras recordar de ese momento..."
             ></textarea>
           </div>
@@ -122,7 +134,7 @@
           <!-- Botón de envío -->
           <button
             type="submit"
-            class="w-full bg-gradient-to-r from-emerald-500 to-emerald-600 text-white py-4 rounded-xl font-semibold hover:from-emerald-600 hover:to-emerald-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 active:translate-y-0"
+            class="w-full bg-gradient-to-r from-emerald-500 to-emerald-600 text-white py-3 sm:py-4 rounded-xl font-semibold hover:from-emerald-600 hover:to-emerald-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 active:translate-y-0 text-sm sm:text-base"
           >
             <span class="flex items-center justify-center gap-2">
               <span>Guardar Recuerdo</span>
@@ -133,16 +145,18 @@
         <!-- Mensaje de confirmación -->
         <div
           id="mensaje"
-          class="mt-8 hidden opacity-0 transition-opacity duration-500"
+          class="mt-6 sm:mt-8 hidden opacity-0 transition-opacity duration-500"
         >
           <div
-            class="bg-gradient-to-r from-emerald-50 to-emerald-100 border-2 border-emerald-300 text-emerald-800 px-6 py-4 rounded-xl text-center shadow-md"
+            class="bg-gradient-to-r from-emerald-50 to-emerald-100 border-2 border-emerald-300 text-emerald-800 px-4 sm:px-6 py-3 sm:py-4 rounded-xl text-center shadow-md"
           >
             <div class="flex items-center justify-center gap-2 mb-1">
-              <span class="text-2xl">✓</span>
-              <span class="font-semibold text-lg">¡Recuerdo guardado!</span>
+              <span class="text-xl sm:text-2xl">✓</span>
+              <span class="font-semibold text-base sm:text-lg"
+                >¡Recuerdo guardado!</span
+              >
             </div>
-            <p class="text-sm text-emerald-700">
+            <p class="text-xs sm:text-sm text-emerald-700">
               Este momento quedará por siempre en nuestro corazón 💚
             </p>
           </div>

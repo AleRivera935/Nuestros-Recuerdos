@@ -6,40 +6,56 @@
     <title>Nuestros Recuerdos - Galería</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="icon" href="img/logo.png" />
-    <link rel="stylesheet" href="style.css" />
+    <style>
+      .gallery-item {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .gallery-item:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+    </style>
   </head>
 
   <body style="background-color: #f6f7f7" class="text-gray-800 font-sans">
     <!-- Navbar -->
     <header class="bg-white shadow-sm sticky top-0 z-50">
       <div
-        class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"
+        class="max-w-6xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between"
       >
+        <!-- Logo y Título -->
         <div class="flex items-center gap-2">
-          <img src="img/logo.png" alt="Logo" class="w-8 h-8" />
-          <h1 class="font-semibold text-xl text-gray-900">
+          <img src="img/logo.png" alt="Logo" class="w-8 h-8 sm:w-10 sm:h-10" />
+          <h1
+            class="font-semibold text-base sm:text-lg md:text-xl text-gray-900 whitespace-nowrap"
+          >
             Nuestros Recuerdos
           </h1>
         </div>
-        <nav class="flex items-center gap-6 text-sm">
+
+        <!-- Menú Horizontal -->
+        <nav
+          class="flex items-center gap-3 sm:gap-4 md:gap-6 text-xs sm:text-sm"
+        >
           <a
             href="index.html"
-            class="text-gray-700 hover:text-emerald-500 transition"
+            class="text-gray-700 hover:text-emerald-500 transition whitespace-nowrap"
             >Inicio</a
           >
           <a
             href="viaje.html"
-            class="text-gray-700 hover:text-emerald-500 transition"
+            class="text-gray-700 hover:text-emerald-500 transition whitespace-nowrap"
             >Primer viaje</a
           >
           <a
             href="galeria.html"
-            class="bg-emerald-400 text-white px-4 py-1 rounded-full hover:bg-emerald-500 transition"
+            class="bg-emerald-400 text-white px-3 sm:px-4 py-1 rounded-full hover:bg-emerald-500 transition whitespace-nowrap"
             >Galería</a
           >
           <a
             href="formulario.html"
-            class="text-gray-700 hover:text-emerald-500 transition"
+            class="text-gray-700 hover:text-emerald-500 transition whitespace-nowrap"
             >Recuerdos</a
           >
         </nav>
@@ -47,249 +63,98 @@
     </header>
 
     <!-- Galería -->
-    <main class="max-w-6xl mx-auto px-6 py-12">
-      <div class="bg-white rounded-2xl shadow-md p-8">
-        <h2 class="text-2xl font-semibold text-gray-900 mb-6 text-center">
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+      <div class="bg-white rounded-2xl shadow-md p-4 sm:p-6 md:p-8">
+        <h2
+          class="text-xl sm:text-2xl font-semibold text-gray-900 mb-4 sm:mb-6 text-center"
+        >
           📸 Nuestra Galería de Momentos
         </h2>
-        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+        <div
+          class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"
+        >
           <img
             src="img/foto10.jpg"
             alt="Foto 10"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal10', 'Foto 10')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto11.jpg"
             alt="Foto 11"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal11', 'Foto 11')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto12.jpg"
             alt="Foto 12"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal12', 'Foto 12')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto13.jpg"
             alt="Foto 13"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal13', 'Foto 13')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto14.jpg"
             alt="Foto 14"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal14', 'Foto 14')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto15.jpg"
             alt="Foto 15"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal15', 'Foto 15')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto16.jpg"
             alt="Foto 16"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal16', 'Foto 16')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto17.jpg"
             alt="Foto 17"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal17', 'Foto 17')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto18.jpg"
             alt="Foto 18"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal18', 'Foto 18')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto19.jpg"
             alt="Foto 19"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal19', 'Foto 19')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto20.jpg"
             alt="Foto 20"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal20', 'Foto 20')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto21.jpg"
             alt="Foto 21"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal21', 'Foto 21')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto22.jpg"
             alt="Foto 22"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal22', 'Foto 22')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto23.jpg"
             alt="Foto 23"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal23', 'Foto 23')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto24.jpg"
             alt="Foto 24"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal24', 'Foto 24')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
           <img
             src="img/foto25.jpg"
             alt="Foto 25"
-            class="gallery-item rounded-lg object-cover w-full h-40"
-            onclick="openModal('modal25', 'Foto 25')"
+            class="gallery-item rounded-lg object-cover w-full h-32 sm:h-40"
           />
         </div>
       </div>
     </main>
-
-    <!-- Modales -->
-    <div id="modal10" class="modal" onclick="closeModal('modal10')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal10')">&times;</span>
-        <img src="img/foto10.jpg" alt="Foto 10" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal11" class="modal" onclick="closeModal('modal11')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal11')">&times;</span>
-        <img src="img/foto11.jpg" alt="Foto 11" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal12" class="modal" onclick="closeModal('modal12')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal12')">&times;</span>
-        <img src="img/foto12.jpg" alt="Foto 12" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal13" class="modal" onclick="closeModal('modal13')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal13')">&times;</span>
-        <img src="img/foto13.jpg" alt="Foto 13" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal14" class="modal" onclick="closeModal('modal14')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal14')">&times;</span>
-        <img src="img/foto14.jpg" alt="Foto 14" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal15" class="modal" onclick="closeModal('modal15')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal15')">&times;</span>
-        <img src="img/foto15.jpg" alt="Foto 15" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal16" class="modal" onclick="closeModal('modal16')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal16')">&times;</span>
-        <img src="img/foto16.jpg" alt="Foto 16" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal17" class="modal" onclick="closeModal('modal17')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal17')">&times;</span>
-        <img src="img/foto17.jpg" alt="Foto 17" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal18" class="modal" onclick="closeModal('modal18')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal18')">&times;</span>
-        <img src="img/foto18.jpg" alt="Foto 18" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal19" class="modal" onclick="closeModal('modal19')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal19')">&times;</span>
-        <img src="img/foto19.jpg" alt="Foto 19" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal20" class="modal" onclick="closeModal('modal20')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal20')">&times;</span>
-        <img src="img/foto20.jpg" alt="Foto 20" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal21" class="modal" onclick="closeModal('modal21')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal21')">&times;</span>
-        <img src="img/foto21.jpg" alt="Foto 21" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal22" class="modal" onclick="closeModal('modal22')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal22')">&times;</span>
-        <img src="img/foto22.jpg" alt="Foto 22" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal23" class="modal" onclick="closeModal('modal23')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal23')">&times;</span>
-        <img src="img/foto23.jpg" alt="Foto 23" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal24" class="modal" onclick="closeModal('modal24')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal24')">&times;</span>
-        <img src="img/foto24.jpg" alt="Foto 24" class="modal-content" />
-      </div>
-    </div>
-
-    <div id="modal25" class="modal" onclick="closeModal('modal25')">
-      <div class="modal-box" onclick="event.stopPropagation()">
-        <span class="close" onclick="closeModal('modal25')">&times;</span>
-        <img src="img/foto25.jpg" alt="Foto 25" class="modal-content" />
-      </div>
-    </div>
-
-    <script>
-      function openModal(modalId, caption) {
-        let modal = document.getElementById(modalId);
-        modal.style.display = "flex";
-        setTimeout(() => {
-          modal.classList.add("show");
-        }, 10);
-      }
-
-      function closeModal(modalId) {
-        let modal = document.getElementById(modalId);
-        modal.classList.remove("show");
-        setTimeout(function () {
-          modal.style.display = "none";
-        }, 300);
-      }
-
-      document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape") {
-          document.querySelectorAll(".modal.show").forEach((modal) => {
-            closeModal(modal.id);
-          });
-        }
-      });
-    </script>
   </body>
 </html>
